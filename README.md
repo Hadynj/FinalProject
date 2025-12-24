@@ -1,14 +1,14 @@
 # Final Project
-Project overview:
+The goal of this project is to develop a full-stack application that demonstrate knowledge of systems architecture by integrating the core components of a modern web application. 
 
-Technologies used 
+Technologies used includes React, PostGre, Express, Nodes
 
 Installation/setup instructions 
 
 Link to the live deployed application
 
-Any notes about your process, 
+Notes about your process:
 
-what you learned, or 
+learned: HTML, CSS, JavaScript, BootStrap, React 
 
-AI tools you used to help build it Use AI 
+AI tools used:
